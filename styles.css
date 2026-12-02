@@ -399,6 +399,8 @@ footer.site {
 
 footer.site a { color: var(--muted); text-decoration: none; }
 footer.site a:hover { color: var(--accent); }
+footer.site .maintained { margin: 0.9rem 0 0; font-size: 0.8rem; }
+footer.site .maintained a { text-decoration: underline; text-underline-offset: 2px; }
 
 /* ======== MOBILE ======== */
 
